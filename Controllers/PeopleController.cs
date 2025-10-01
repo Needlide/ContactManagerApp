@@ -24,6 +24,11 @@ public class PersonalDataApiController(AppDbContext dbContext) : ControllerBase
             return BadRequest();
         }
 
+        if (!ModelState.IsValid)
+        {
+            return BadRequest(ModelState);
+        }
+
         var dbData = await dbContext.PersonalData.FindAsync(id);
         if (dbData == null)
         {

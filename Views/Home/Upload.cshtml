@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Upload CSV";
+}
+
+<h2>Upload CSV File</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+<form asp-action="Upload" asp-controller="Home" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="csvFile">Select CSV file</label>
+        <input type="file" name="csvFile" id="csvFile" accept=".csv" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Upload</button>
+</form>

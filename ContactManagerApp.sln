@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactManagerApp", "ContactManagerApp.csproj", "{DE624E88-C82D-4956-9E83-E5D1D1F4E91D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactManagerDAL", "..\ContactManagerDAL\ContactManagerDAL.csproj", "{0011ACA3-DEDD-481E-9C26-D798666461DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE624E88-C82D-4956-9E83-E5D1D1F4E91D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE624E88-C82D-4956-9E83-E5D1D1F4E91D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE624E88-C82D-4956-9E83-E5D1D1F4E91D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE624E88-C82D-4956-9E83-E5D1D1F4E91D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0011ACA3-DEDD-481E-9C26-D798666461DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0011ACA3-DEDD-481E-9C26-D798666461DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0011ACA3-DEDD-481E-9C26-D798666461DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0011ACA3-DEDD-481E-9C26-D798666461DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

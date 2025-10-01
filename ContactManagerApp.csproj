@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <_ContentIncludedByDefault Remove="ContactManagerDAL\bin\Debug\net9.0\ContactManagerDAL.deps.json" />
+      <_ContentIncludedByDefault Remove="ContactManagerDAL\obj\ContactManagerDAL.csproj.nuget.dgspec.json" />
+      <_ContentIncludedByDefault Remove="ContactManagerDAL\obj\project.assets.json" />
+      <_ContentIncludedByDefault Remove="ContactManagerDAL\obj\project.packagespec.json" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\ContactManagerDAL\ContactManagerDAL.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
+        <PrivateAssets>all</PrivateAssets>
+        <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      </PackageReference>
+    </ItemGroup>
+
+</Project>

@@ -40,7 +40,7 @@ public class PersonalDataApiController(AppDbContext dbContext) : ControllerBase
         return NoContent();
     }
     
-    [HttpDelete("{id}")]
+    [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {
         var dataToDelete = await dbContext.PersonalData.FindAsync(id);
